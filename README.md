@@ -1,0 +1,2 @@
+# china_book_find
+这是一个基于采集后的pdf进行搜索跳转的项目
